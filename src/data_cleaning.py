@@ -18,3 +18,7 @@ def handle_missing_values(df):
     df = df.dropna(subset=["price", "qty", "date_sold"])
     return df
 # dropped missing values assisted by copilot
+def remove_invalid_rows(df):
+    df = df[(df["price"] >= 0) & (df["qty"] >= 0)]
+    return df
+#removed invaid rows
