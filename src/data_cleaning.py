@@ -14,3 +14,7 @@ def strip_whitespace(df):
     df["CATEGORY"] = df["CATEGORY"].str.strip().str.title()
     return df
 # stripped whitespace from specific columns and standardized case
+def handle_missing_values(df):
+    df = df.dropna(subset=["price", "qty", "date_sold"])
+    return df
+# dropped missing values assisted by copilot
