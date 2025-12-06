@@ -22,3 +22,6 @@ def remove_invalid_rows(df):
     df = df[(df["price"] >= 0) & (df["qty"] >= 0)]
     return df
 #removed invaid rows
+def save_cleaned_data(df, output_path):
+    df.to_csv(output_path, index=False)
+# saved cleaned data to a new file
